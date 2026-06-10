@@ -1,0 +1,6 @@
+.DS_Store
+assets/.DS_Store
+artifacts/
+node_modules/
+.env
+.env.*

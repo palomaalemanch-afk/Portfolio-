@@ -25,3 +25,16 @@ Para conectar desde un backend o una futura app con servidor:
 4. Usar `DIRECT_URL` para migraciones mediante pooler session-mode.
 
 No conectar Postgres directo desde el navegador: las credenciales quedarian expuestas.
+
+## Prisma
+
+El proyecto incluye una configuracion inicial de Prisma en `prisma/schema.prisma`.
+
+Scripts preparados:
+
+- `npm run prisma:generate`
+- `npm run prisma:migrate`
+- `npm run prisma:studio`
+
+Los modelos de datos se agregaran cuando definamos que va a guardar la experiencia
+interactiva, por ejemplo diagnosticos, consultas, selecciones o formularios.

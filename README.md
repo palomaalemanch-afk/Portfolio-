@@ -38,3 +38,14 @@ Scripts preparados:
 
 Los modelos de datos se agregaran cuando definamos que va a guardar la experiencia
 interactiva, por ejemplo diagnosticos, consultas, selecciones o formularios.
+
+## Calendly
+
+La integracion de reuniones queda preparada en `integrations/calendly-inline.html`.
+
+URL configurada:
+
+`https://calendly.com/palomaalemanch/30min?primary_color=ac0f0f`
+
+Cuando construyamos la seccion de contacto o agenda, se puede insertar ese widget
+inline o adaptar la misma URL a un boton/modal.
